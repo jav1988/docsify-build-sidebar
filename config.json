@@ -1,0 +1,27 @@
+{
+    "HomePath": "E:\\Notes",
+    "DisableGenerateReadmeFile": false,
+    "IgnoreFile": [
+        "_coverpage.md",
+        "_navbar.md",
+        "_sidebar.md",
+        "工作手册.md",
+        "crypto.md"
+    ],
+    "IgnoreDir": [
+        "sidebar_win-x64",
+        ".git",
+        "_media",
+        "_plugs",
+        "_themes",
+        "typora_pics",
+        "vendor",
+        "_docs",
+        "_webs",
+        "_srcs",
+        "_sidebar",
+        "_temp",
+        ".nojekyll"
+    ],
+    "IgnoreDirNameContain": [".assets"]
+}
